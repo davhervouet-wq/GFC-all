@@ -40,9 +40,9 @@
 
 ## 3. Traiter la somme non reçue (le cœur comptable)
 
-Deux options — choisir et cocher :
+**✅ Décision du 24/08/2026 : Option B — abandon de créance** (pas de recouvrement).
 
-### Option A — Recouvrer la créance
+### Option A — Recouvrer la créance — *non retenue*
 - [ ] Laisser la facture **en dette** sur la fiche (elle reflète la réalité comptable).
 - [ ] Relancer par email/courrier ; si sans réponse : mise en demeure
   (module de recouvrement Resamania si activé).
@@ -50,7 +50,7 @@ Deux options — choisir et cocher :
   jusqu'à la date effective restent exigibles. Si engagement initial en cours,
   le contrat peut permettre de réclamer le solde.
 
-### Option B — Abandonner la créance (write-off)
+### Option B — Abandonner la créance (write-off) — **retenue**
 - [ ] Fiche → onglet financier → **« Créer un avoir »** du montant exact de la facture impayée.
   Motif à consigner : « Abandon de créance — blocage prélèvement + résiliation ».
 - [ ] Sur la facture impayée → **« Utiliser un avoir »** → solder la facture avec cet avoir.
@@ -82,9 +82,9 @@ Deux options — choisir et cocher :
 | Date | Action | Fait par |
 |---|---|---|
 | 24/08/2026 | Blocage du prélèvement constaté, procédure créée | David |
+| 24/08/2026 | Décision : abandon de créance (option B) | David |
 | | Résiliation saisie dans Resamania | |
-| | Option comptable choisie (A ou B) | |
-| | Facture soldée par avoir / relance envoyée | |
+| | Avoir créé et utilisé sur la facture impayée | |
 
 > ⚖️ Note : contenu opérationnel, pas un conseil juridique. Pour un vrai contentieux
 > de recouvrement, passer par l'expert-comptable ou un avocat.
