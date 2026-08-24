@@ -29,13 +29,12 @@
 
 - [ ] ⚠️ **Fenêtre J-3** : si un lot de prélèvement doit partir dans les 3 jours ouvrés,
   attendre son passage avant de toucher à l'abonnement (sinon erreurs SlimPay).
-- [ ] Fiche membre → onglet **Abonnement** → trois points → **« Résilier l'abonnement »** :
-  - Date de réception de la demande : aujourd'hui.
-  - Motif : impayé / blocage de prélèvement (résiliation à l'initiative du club).
-  - Date effective : selon préavis contractuel, ou immédiate si le contrat prévoit
-    une clause résolutoire pour non-paiement.
-- [ ] Mode de remboursement : **« Ne pas rembourser »** — rien n'a été encaissé,
-  il n'y a rien à rembourser. Cela stoppe aussi les échéances futures.
+- [x] Fiche membre → onglet **Abonnement** → trois points → **« Résilier l'abonnement »** :
+  - ✅ Fait le 24/08/2026 — fin de service au 24/08/2026, période de facturation
+    du 22/08 au 18/09/2026.
+  - Option choisie : **« Solder la période en cours, intégralement »** →
+    les 4 échéances de 8,74 € (22/08, 29/08, 05/09, 12/09) sont annulées ou
+    compensées par un avoir automatique. Facturation et prélèvements stoppés.
 - [ ] Vérifier l'**échéancier** après validation : plus aucune échéance après la date effective.
 
 ## 3. Traiter la somme non reçue (le cœur comptable)
@@ -51,9 +50,11 @@
   le contrat peut permettre de réclamer le solde.
 
 ### Option B — Abandonner la créance (write-off) — **retenue**
-- [ ] Fiche → onglet financier → **« Créer un avoir »** du montant exact de la facture impayée.
-  Motif à consigner : « Abandon de créance — blocage prélèvement + résiliation ».
-- [ ] Sur la facture impayée → **« Utiliser un avoir »** → solder la facture avec cet avoir.
+- [x] ✅ Réalisé automatiquement par Resamania le 24/08/2026 via l'option
+  **« Solder la période en cours, intégralement »** de la résiliation :
+  échéances annulées / compensées par avoir. Pas d'avoir manuel à créer.
+- [ ] Vérifier sur l'onglet financier que la facture du 22/08 (prélèvement bloqué)
+  est bien soldée par avoir et qu'il ne reste **aucune dette** sur la fiche.
 - Effet : la dette disparaît, l'avoir vient **corriger le chiffre d'affaires**
   (le CA Resamania comptabilise les ventes impayées ; l'avoir remet CA et réalité en ligne),
   et la fiche est propre pour l'archivage.
@@ -83,8 +84,9 @@
 |---|---|---|
 | 24/08/2026 | Blocage du prélèvement constaté, procédure créée | David |
 | 24/08/2026 | Décision : abandon de créance (option B) | David |
-| | Résiliation saisie dans Resamania | |
-| | Avoir créé et utilisé sur la facture impayée | |
+| 24/08/2026 | Résiliation saisie — fin de service 24/08, « Solder la période en cours, intégralement » (4 échéances de 8,74 € annulées/compensées) | David |
+| 24/08/2026 | Avoir géré automatiquement par l'option « Solder intégralement » | Resamania |
+| | Vérif finale : aucune dette sur la fiche, statut « Acceptée », pas de re-présentation SlimPay | |
 
 > ⚖️ Note : contenu opérationnel, pas un conseil juridique. Pour un vrai contentieux
 > de recouvrement, passer par l'expert-comptable ou un avocat.
